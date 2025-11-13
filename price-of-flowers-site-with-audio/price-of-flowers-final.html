@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>The Price of Flowers — Beautiful Liquid Glass (Narration + Q&A)</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#071025; --muted:rgba(234,242,255,0.78); --accent:#eaf2ff; --glass:rgba(255,255,255,0.04);
+  --border:rgba(255,255,255,0.06); --radius:18px; --glass-blur:12px; --max-width:1100px;
+}
+html,body{height:100%;margin:0;font-family:Inter,system-ui,Arial;background:radial-gradient(800px 400px at 10% 12%, rgba(130,233,255,0.04), transparent 8%), radial-gradient(700px 380px at 92% 86%, rgba(255,143,176,0.03), transparent 6%), linear-gradient(180deg,#050408,#071025);color:var(--muted);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;padding:36px;box-sizing:border-box}
+.container{max-width:var(--max-width);margin:0 auto;display:grid;grid-template-columns:2fr 1fr;gap:24px;align-items:start}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:20px;padding:20px;border:1px solid var(--border);backdrop-filter:blur(var(--glass-blur)) saturate(120%);box-shadow:0 18px 40px rgba(2,6,23,0.6)}
+.header{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:6px}
+.brand{display:flex;gap:14px;align-items:center}
+.logo{width:72px;height:72px;border-radius:16px;background:linear-gradient(135deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));display:flex;align-items:center;justify-content:center;color:var(--accent);font-weight:800;font-size:28px;font-family:Playfair Display;border:1px solid rgba(255,255,255,0.04);backdrop-filter:blur(10px)}
+.title h1{margin:0;font-family:Playfair Display;font-size:20px;color:var(--accent)}.title p{margin:2px 0 0;font-size:13px;color:rgba(255,255,255,0.7)}
+.controls{display:flex;gap:10px;align-items:center}
+.btn{padding:10px 14px;border-radius:12px;border:1px solid var(--border);background:linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));color:var(--accent);font-weight:700;cursor:pointer;display:inline-flex;gap:8px;align-items:center;text-decoration:none}
+.small{font-size:13px;color:rgba(255,255,255,0.72)}
+
+/* hero & content */
+.hero{display:flex;gap:18px;align-items:flex-start;margin-bottom:12px}
+.hero-left{flex:1}
+.badge{display:inline-flex;padding:8px 12px;border-radius:999px;background:linear-gradient(90deg, rgba(130,233,255,0.06), rgba(255,143,176,0.04));border:1px solid rgba(255,255,255,0.03);color:var(--accent);font-weight:700;font-size:13px}
+.hero h2{margin:12px 0 6px;color:var(--accent);font-family:Playfair Display;font-size:22px}
+.hero p{margin:0;color:var(--muted);line-height:1.6;font-size:15px}
+
+.pill{display:inline-block;padding:8px 10px;border-radius:12px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.03);font-weight:700;font-size:13px;color:var(--accent);margin-right:8px}
+
+/* q&a accordions */
+.accordion{border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,0.03);background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.006));}
+.accordion button{width:100%;text-align:left;padding:12px 16px;background:transparent;border:none;color:var(--accent);font-weight:700;cursor:pointer;font-size:15px;display:flex;justify-content:space-between;align-items:center}
+.accordion .panel{padding:12px 16px;border-top:1px solid rgba(255,255,255,0.02);color:var(--muted);font-size:14px;display:none}
+.accordion .panel.show{display:block}
+
+/* narration controls */
+.narration{display:flex;gap:10px;align-items:center;margin-top:10px}
+.select, .range{background:transparent;border:1px solid rgba(255,255,255,0.04);padding:8px;border-radius:10px;color:var(--muted);font-weight:600}
+.range{width:120px}
+
+/* aside */
+aside{display:flex;flex-direction:column;gap:16px}
+.aside .card{position:sticky;top:28px}
+
+/* responsive */
+@media (max-width:1000px){.container{grid-template-columns:1fr}.aside .card{position:static} .logo{width:60px;height:60px}}
+</style>
+</head>
+<body>
+  <div class="container">
+    <main>
+      <div class="header">
+        <div class="brand">
+          <div class="logo">S</div>
+          <div class="title">
+            <h1>The Price of Flowers</h1>
+            <p class="small">Easy English summary — with narration & Q&A accordions</p>
+          </div>
+        </div>
+
+        <div class="controls">
+          <a class="btn" href="./The_Price_of_Flowers_Easy_Summary_Shadh.pdf" download>Download PDF</a>
+          <button class="btn" id="toggleRead">Play Narration</button>
+        </div>
+      </div>
+
+      <section class="card hero" aria-labelledby="heroTitle">
+        <div class="hero-left">
+          <div class="badge">Class 11 · Liquid glass</div>
+          <h2 id="heroTitle">A tender story of love, sacrifice & human kindness</h2>
+          <p class="small">Below is the full summary written in simple English. Use the narration player to listen — the voice uses your browser's built-in speech synthesis (no audio file required). You can also download the PDF from the button above.</p>
+
+          <div style="margin-top:12px">
+            <span class="pill">Themes: Love · Sacrifice</span>
+            <span class="pill">Setting: London / India</span>
+            <span class="pill">Level: Class 11</span>
+          </div>
+
+          <div class="narration" style="margin-top:12px" aria-label="Narration controls">
+            <label class="small" for="voiceSelect">Voice</label>
+            <select id="voiceSelect" class="select"></select>
+            <label class="small" for="rateRange">Rate</label>
+            <input id="rateRange" class="range" type="range" min="0.7" max="1.6" step="0.05" value="1">
+            <button class="btn secondary" id="pauseBtn" style="background:transparent;border:1px solid rgba(255,255,255,0.03)">Pause</button>
+            <button class="btn secondary" id="stopBtn" style="background:transparent;border:1px solid rgba(255,255,255,0.03)">Stop</button>
+          </div>
+        </div>
+        <div style="flex:0 0 260px;display:flex;align-items:center;justify-content:center">
+          <div style="width:100%;border-radius:12px;padding:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.03);backdrop-filter:blur(10px)">
+            <div style="font-family:Playfair Display;color:var(--accent);font-weight:700;margin-bottom:8px">Quick Quote</div>
+            <div style="color:var(--muted)">"The real price of the flowers was not the coin — it was Maggie's love and sacrifice."</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" id="summaryCard">
+        <h3>Full Easy Summary</h3>
+        <p><strong>About the Author:</strong> Prabhat Kumar Mukhopadhyay (1873–1932) was a noted Indian writer. His stories often show human feelings and moral values.</p>
+
+        <h4 style="color:var(--accent)">Beginning</h4>
+        <p>Mr. Gupta, an Indian living in London, visits a vegetarian restaurant and meets Maggie (Alice Margaret Clifford), a poor but polite girl. Maggie asks if he is a vegetarian because her brother Frank is in India. They become friendly.</p>
+
+        <h4 style="color:var(--accent)">Maggie's family</h4>
+        <p>Maggie lives with her widowed mother, Mrs. Clifford. They are poor and worried because Frank has not written for a long time. Frank serves in the British Army in India.</p>
+
+        <h4 style="color:var(--accent)">Mr. Gupta visits</h4>
+        <p>Maggie invites Mr. Gupta to their home. Mrs. Clifford asks many questions about India and believes in superstitions. Mr. Gupta comforts them — he gently pretends the crystal ring shows Frank alive to give them hope.</p>
+
+        <h4 style="color:var(--accent)">Sad news & Maggie's gift</h4>
+        <p>Later Mr. Gupta learns Frank has died in India. Before leaving for India, Maggie gives Mr. Gupta <strong>one shilling</strong> — her only coin — and asks him to place flowers on her brother's grave. Mr. Gupta is deeply moved.</p>
+
+        <h4 style="color:var(--accent)">The real price</h4>
+        <p>When Mr. Gupta places the flowers, he understands the real cost was not money but Maggie's love, grief, and sacrifice.</p>
+
+        <h4 style="color:var(--accent)">Moral</h4>
+        <ul>
+          <li>Love and kindness are more valuable than money.</li>
+          <li>Small acts of compassion mean a lot to people in pain.</li>
+          <li>Even the poorest heart can be rich in love.</li>
+        </ul>
+      </section>
+    </main>
+
+    <aside>
+      <div class="card" id="chars">
+        <h3>Main Characters</h3>
+        <ul>
+          <li><strong>Maggie</strong> — poor, kind, devoted to her brother.</li>
+          <li><strong>Mrs. Clifford</strong> — widowed mother, emotional and superstitious.</li>
+          <li><strong>Mr. Gupta</strong> — sympathetic narrator.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Themes</h3>
+        <ul>
+          <li>Love & sacrifice</li>
+          <li>Faith and comfort</li>
+          <li>Value beyond money</li>
+          <li>Human kindness</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Quick Q & A (tap to expand)</h3>
+        <div class="accordion" id="qa1">
+          <button aria-expanded="false">What does the title mean?<span>+</span></button>
+          <div class="panel">It means the emotional cost — the love and sacrifice behind the flowers, not the coin's monetary value.</div>
+        </div>
+
+        <div class="accordion" id="qa2" style="margin-top:10px">
+          <button aria-expanded="false">Why did Maggie give one shilling?<span>+</span></button>
+          <div class="panel">It was her only coin; she wanted Mr. Gupta to put flowers on her brother's grave as a sign of love.</div>
+        </div>
+
+        <div class="accordion" id="qa3" style="margin-top:10px">
+          <button aria-expanded="false">How did Mr. Gupta comfort them?<span>+</span></button>
+          <div class="panel">He pretended to see Frank alive in the crystal ring so the mother could feel hope for a while.</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Study tips</h3>
+        <ul>
+          <li>Remember the sequence of events (meet → invite → ring → news → shilling).</li>
+          <li>Explain the title emotionally.</li>
+          <li>Practice short-answer questions for exams.</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+<script>
+// ---------------------- Speech Synthesis Narration ----------------------
+const summaryText = `About the author. Prabhat Kumar Mukhopadhyay, born 1873, was a noted Indian writer. 
+Beginning. Mr. Gupta, an Indian living in London, visits a vegetarian restaurant and meets Maggie, a poor but polite girl. Maggie asks if he is a vegetarian because her brother Frank is in India. They become friendly. 
+Maggie's family. Maggie lives with her widowed mother, Mrs. Clifford. They are poor and worried because Frank has not written for a long time. Frank serves in the British Army in India. 
+Mr. Gupta visits. Maggie invites Mr. Gupta to their home. Mrs. Clifford asks many questions about India and believes in superstitions. Mr. Gupta comforts them — he gently pretends the crystal ring shows Frank alive to give them hope. 
+Sad news and Maggie's gift. Later Mr. Gupta learns Frank has died in India. Before leaving for India, Maggie gives Mr. Gupta one shilling — her only coin — and asks him to place flowers on her brother's grave. 
+The real price. When Mr. Gupta places the flowers, he understands the real cost was not money but Maggie's love, grief, and sacrifice. 
+Moral. Love and kindness are more valuable than money. Small acts of compassion mean a lot to people in pain. Even the poorest heart can be rich in love.`;
+
+// Create utterance function
+let synth = window.speechSynthesis;
+let utter;
+let isPlaying = false;
+
+function populateVoices(){
+  const select = document.getElementById('voiceSelect');
+  select.innerHTML = '';
+  const voices = synth.getVoices() || [];
+  voices.forEach((v,i)=>{
+    const opt = document.createElement('option');
+    opt.value = i;
+    opt.textContent = `${v.name} — ${v.lang}` + (v.default ? ' (default)' : '');
+    select.appendChild(opt);
+  });
+}
+
+populateVoices();
+if (speechSynthesis.onvoiceschanged !== undefined) speechSynthesis.onvoiceschanged = populateVoices;
+
+function speakText(){
+  if(!synth) return alert('Speech synthesis not supported in this browser.');
+  if(isPlaying){ // already playing
+    // resume if paused
+    synth.resume();
+    return;
+  }
+  utter = new SpeechSynthesisUtterance(summaryText);
+  const select = document.getElementById('voiceSelect');
+  const voices = synth.getVoices();
+  const idx = parseInt(select.value || '0',10);
+  if(voices[idx]) utter.voice = voices[idx];
+  utter.rate = parseFloat(document.getElementById('rateRange').value || '1');
+  utter.onend = ()=>{ isPlaying=false; document.getElementById('toggleRead').textContent='Play Narration'; }
+  isPlaying = true;
+  document.getElementById('toggleRead').textContent = 'Playing…';
+  synth.speak(utter);
+}
+
+document.getElementById('toggleRead').addEventListener('click', ()=>{
+  if(!synth) return alert('Speech synthesis not supported in this browser.');
+  if(isPlaying){
+    synth.pause();
+    isPlaying=false;
+    document.getElementById('toggleRead').textContent='Resume Narration';
+  } else {
+    speakText();
+  }
+});
+
+document.getElementById('pauseBtn').addEventListener('click', ()=>{
+  if(synth && synth.speaking) synth.pause();
+  isPlaying=false;
+  document.getElementById('toggleRead').textContent='Resume Narration';
+});
+document.getElementById('stopBtn').addEventListener('click', ()=>{
+  if(synth) synth.cancel();
+  isPlaying=false;
+  document.getElementById('toggleRead').textContent='Play Narration';
+});
+
+// ---------------------- Accordions ----------------------
+document.querySelectorAll('.accordion').forEach(acc=>{
+  const btn = acc.querySelector('button');
+  const panel = acc.querySelector('.panel');
+  btn.addEventListener('click', ()=>{
+    const open = panel.classList.toggle('show');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.querySelector('span').textContent = open ? '−' : '+';
+  });
+});
+
+</script>
+</body>
+</html>
